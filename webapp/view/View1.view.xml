@@ -1,0 +1,98 @@
+<mvc:View controllerName="project1.controller.View1"
+    xmlns:H="sap.ui.layout"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:iz="sap.m"
+    xmlns="sap.m">
+
+    <Page id="page" title="project1"
+        showNavButton="true"         
+        navButtonPress="onNavBack">
+
+        <subHeader>
+            <Bar>
+                <contentMiddle>
+                    <Text text="wedding"/>
+                </contentMiddle>
+            </Bar>
+        </subHeader>
+
+        <content>
+            <H:VerticalLayout class="fullWidth sapUiContentPadding">
+                
+                <Text text="You don’t marry someone you can live with—you marry someone you can’t live without.">
+                    <layoutData>
+                        <FlexItemData
+                            growFactor="1"
+                            baseSize="0"
+                            styleClass="sapUiTinyMargin"/>
+                    </layoutData>
+                </Text>
+
+                <FlexBox 
+                    id="flexLayout"
+                    direction="Column"   
+                    justifyContent="Center" 
+                    alignItems="Center"    
+                    class="sapUiSmallMargin">
+                    
+                    <Button 
+                        id="btnShowImage"
+                        text="Show Image" 
+                        press="onShowImage"   
+                        class="sapUiSmallMarginTop"/>
+                        
+                    <Image 
+                        id="myImage" 
+                        src="images/vd and rush.jpg" 
+                        visible="false"           
+                        width="900px"
+                        height="600px"
+                        class="sapUiSmallMarginTop"/>
+
+                    <Text 
+                        text="Simple Registration Form" 
+                        class="sapUiMediumMarginTop" 
+                        textAlign="Center"       
+                        design="Bold"/>
+
+                    <VBox width="400px" class="sapUiSmallMarginTop" alignSelf="Center">
+
+                        <Label text="Name" labelFor="inputName" class="sapUiSmallMarginTop"/>
+                        <Input id="inputName" placeholder="Enter your name" class="sapUiSmallMarginTop"/>
+                        
+                        <Label text="Email" labelFor="inputEmail" class="sapUiSmallMarginTop"/>
+                        <Input id="inputEmail" placeholder="Enter your email" class="sapUiSmallMarginTop"/>
+                        
+                        <Label text="Phone No" labelFor="inputPhone" class="sapUiSmallMarginTop"/>
+                        <Input id="inputPhone" placeholder="Enter your phone number" class="sapUiSmallMarginTop"/>
+                        
+                        <Label text="Address" labelFor="inputAddress" class="sapUiSmallMarginTop"/>
+                        <Input id="inputAddress" placeholder="Enter your address" class="sapUiSmallMarginTop"/>
+                        
+                        <Label text="City" labelFor="inputCity" class="sapUiSmallMarginTop"/>
+                        <Input id="inputCity" placeholder="Enter your city" class="sapUiSmallMarginTop"/>
+                        
+                    </VBox>
+                    
+                </FlexBox>
+            </H:VerticalLayout>
+        </content>
+
+        <footer>
+            <Toolbar>
+                <ToolbarSpacer/>
+                <Button
+                    id="btnSubmitForm"
+                    text="Submit"
+                    press=".onSubmitForm"   
+                    type="Emphasized"/>
+                <Button
+                    id="btnDeleteForm"
+                    text="Delete"
+                    press=".onDeleteForm"  
+                    type="Reject"/>
+            </Toolbar>
+        </footer>
+
+    </Page>
+</mvc:View>
